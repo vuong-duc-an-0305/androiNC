@@ -1,0 +1,90 @@
+[
+    {
+        "merged": "C:\\Users\\vuong\\.gradle\\daemon\\9.0-milestone-1\\com.fitness.fittrack.app-debug-37:\\layout_activity_history.xml.flat",
+        "source": "C:\\Users\\vuong\\.gradle\\daemon\\9.0-milestone-1\\com.fitness.fittrack.app-main-39:\\layout\\activity_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\vuong\\.gradle\\daemon\\9.0-milestone-1\\com.fitness.fittrack.app-debug-37:\\drawable_circle_border.xml.flat",
+        "source": "C:\\Users\\vuong\\.gradle\\daemon\\9.0-milestone-1\\com.fitness.fittrack.app-main-39:\\drawable\\circle_border.xml"
+    },
+    {
+        "merged": "C:\\Users\\vuong\\.gradle\\daemon\\9.0-milestone-1\\com.fitness.fittrack.app-debug-37:\\layout_item_history.xml.flat",
+        "source": "C:\\Users\\vuong\\.gradle\\daemon\\9.0-milestone-1\\com.fitness.fittrack.app-main-39:\\layout\\item_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\vuong\\.gradle\\daemon\\9.0-milestone-1\\com.fitness.fittrack.app-debug-37:\\layout_activity_home.xml.flat",
+        "source": "C:\\Users\\vuong\\.gradle\\daemon\\9.0-milestone-1\\com.fitness.fittrack.app-main-39:\\layout\\activity_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\vuong\\.gradle\\daemon\\9.0-milestone-1\\com.fitness.fittrack.app-debug-37:\\drawable_card_selected.xml.flat",
+        "source": "C:\\Users\\vuong\\.gradle\\daemon\\9.0-milestone-1\\com.fitness.fittrack.app-main-39:\\drawable\\card_selected.xml"
+    },
+    {
+        "merged": "C:\\Users\\vuong\\.gradle\\daemon\\9.0-milestone-1\\com.fitness.fittrack.app-debug-37:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\vuong\\.gradle\\daemon\\9.0-milestone-1\\com.fitness.fittrack.app-main-39:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\vuong\\.gradle\\daemon\\9.0-milestone-1\\com.fitness.fittrack.app-debug-37:\\drawable_circle_small_black.xml.flat",
+        "source": "C:\\Users\\vuong\\.gradle\\daemon\\9.0-milestone-1\\com.fitness.fittrack.app-main-39:\\drawable\\circle_small_black.xml"
+    },
+    {
+        "merged": "C:\\Users\\vuong\\.gradle\\daemon\\9.0-milestone-1\\com.fitness.fittrack.app-debug-37:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\vuong\\.gradle\\daemon\\9.0-milestone-1\\com.fitness.fittrack.app-main-39:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\vuong\\.gradle\\daemon\\9.0-milestone-1\\com.fitness.fittrack.app-debug-37:\\layout_activity_register.xml.flat",
+        "source": "C:\\Users\\vuong\\.gradle\\daemon\\9.0-milestone-1\\com.fitness.fittrack.app-main-39:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\vuong\\.gradle\\daemon\\9.0-milestone-1\\com.fitness.fittrack.app-debug-37:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\vuong\\.gradle\\daemon\\9.0-milestone-1\\com.fitness.fittrack.app-main-39:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.fitness.fittrack.app-debug-37:/layout_activity_home.xml.flat",
+        "source": "com.fitness.fittrack.app-main-39:/layout/activity_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\vuong\\.gradle\\daemon\\9.0-milestone-1\\com.fitness.fittrack.app-debug-37:\\layout_activity_exercise.xml.flat",
+        "source": "C:\\Users\\vuong\\.gradle\\daemon\\9.0-milestone-1\\com.fitness.fittrack.app-main-39:\\layout\\activity_exercise.xml"
+    },
+    {
+        "merged": "C:\\Users\\vuong\\.gradle\\daemon\\9.0-milestone-1\\com.fitness.fittrack.app-debug-37:\\drawable_card_unselected.xml.flat",
+        "source": "C:\\Users\\vuong\\.gradle\\daemon\\9.0-milestone-1\\com.fitness.fittrack.app-main-39:\\drawable\\card_unselected.xml"
+    },
+    {
+        "merged": "C:\\Users\\vuong\\.gradle\\daemon\\9.0-milestone-1\\com.fitness.fittrack.app-debug-37:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\vuong\\.gradle\\daemon\\9.0-milestone-1\\com.fitness.fittrack.app-main-39:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\vuong\\.gradle\\daemon\\9.0-milestone-1\\com.fitness.fittrack.app-debug-37:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\vuong\\.gradle\\daemon\\9.0-milestone-1\\com.fitness.fittrack.app-main-39:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\vuong\\.gradle\\daemon\\9.0-milestone-1\\com.fitness.fittrack.app-debug-37:\\drawable_circle_border_thin.xml.flat",
+        "source": "C:\\Users\\vuong\\.gradle\\daemon\\9.0-milestone-1\\com.fitness.fittrack.app-main-39:\\drawable\\circle_border_thin.xml"
+    },
+    {
+        "merged": "C:\\Users\\vuong\\.gradle\\daemon\\9.0-milestone-1\\com.fitness.fittrack.app-debug-37:\\drawable_bg_dialog.xml.flat",
+        "source": "C:\\Users\\vuong\\.gradle\\daemon\\9.0-milestone-1\\com.fitness.fittrack.app-main-39:\\drawable\\bg_dialog.xml"
+    },
+    {
+        "merged": "C:\\Users\\vuong\\.gradle\\daemon\\9.0-milestone-1\\com.fitness.fittrack.app-debug-37:\\drawable_bg_warning.xml.flat",
+        "source": "C:\\Users\\vuong\\.gradle\\daemon\\9.0-milestone-1\\com.fitness.fittrack.app-main-39:\\drawable\\bg_warning.xml"
+    },
+    {
+        "merged": "C:\\Users\\vuong\\.gradle\\daemon\\9.0-milestone-1\\com.fitness.fittrack.app-debug-37:\\layout_activity_setup.xml.flat",
+        "source": "C:\\Users\\vuong\\.gradle\\daemon\\9.0-milestone-1\\com.fitness.fittrack.app-main-39:\\layout\\activity_setup.xml"
+    },
+    {
+        "merged": "C:\\Users\\vuong\\.gradle\\daemon\\9.0-milestone-1\\com.fitness.fittrack.app-debug-37:\\layout_activity_bmi_result.xml.flat",
+        "source": "C:\\Users\\vuong\\.gradle\\daemon\\9.0-milestone-1\\com.fitness.fittrack.app-main-39:\\layout\\activity_bmi_result.xml"
+    },
+    {
+        "merged": "C:\\Users\\vuong\\.gradle\\daemon\\9.0-milestone-1\\com.fitness.fittrack.app-debug-37:\\layout_activity_profile.xml.flat",
+        "source": "C:\\Users\\vuong\\.gradle\\daemon\\9.0-milestone-1\\com.fitness.fittrack.app-main-39:\\layout\\activity_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\vuong\\.gradle\\daemon\\9.0-milestone-1\\com.fitness.fittrack.app-debug-37:\\drawable_border_rounded.xml.flat",
+        "source": "C:\\Users\\vuong\\.gradle\\daemon\\9.0-milestone-1\\com.fitness.fittrack.app-main-39:\\drawable\\border_rounded.xml"
+    }
+]

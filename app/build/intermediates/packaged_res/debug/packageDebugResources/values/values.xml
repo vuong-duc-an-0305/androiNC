@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#000000</color>
+    <string name="app_name">FitTrack</string>
+    <string name="gcm_defaultSenderId" translatable="false">415345473791</string>
+    <string name="google_api_key" translatable="false">AIzaSyCroNAec5jhuR9GPpbwh5Ogm3ATKHQnoEY</string>
+    <string name="google_app_id" translatable="false">1:415345473791:android:c11cd5a69f2ccdf73bf4ca</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCroNAec5jhuR9GPpbwh5Ogm3ATKHQnoEY</string>
+    <string name="google_storage_bucket" translatable="false">fittrack-85b03.firebasestorage.app</string>
+    <string name="project_id" translatable="false">fittrack-85b03</string>
+    <style name="Theme.FitTrack" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">#000000</item>
+        <item name="colorPrimaryDark">#000000</item>
+        <item name="colorAccent">#333333</item>
+        <item name="android:windowBackground">@android:color/white</item>
+    </style>
+</resources>
